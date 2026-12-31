@@ -10,7 +10,7 @@ npm install
 npm run dev
 ```
 
-Open the local address Vite prints (usually http://localhost:5173).
+Open the local address Vite prints (usually http://localhost:3000).
 
 ## 2. Important customisation before publishing
 1. Open `src/main.jsx` and replace `917538818137` in `whatsappNumber` with your WhatsApp business number, digits only including country code.
