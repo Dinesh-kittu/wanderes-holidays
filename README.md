@@ -1,32 +1,30 @@
+# Wanderes Holidays website
 
-# 🌏 Wanderes Holidays
+Responsive React + Vite starter website with one-page scrolling sections, day/night theme, destination cards, traveller categories, meal examples and WhatsApp enquiry form.
 
-A travel website to explore destinations in India, find temples, view food menus and send a trip enquiry.
+## 1. Install
+Install Node.js (LTS), then open this folder in VS Code. In VS Code choose Terminal -> New Terminal and run:
 
-## ✨ Features
-- Popular destinations with places to visit
-- Veg and non-veg breakfast, lunch and dinner menus
-- State-wise temple listing with search
-- India map with places, temples and city-to-city distance
-- Trip enquiry form with a WhatsApp option
-- Day and night mode
-- Mobile-friendly design
-
-## 🛠️ Tech Stack
-React · Vite · Node.js · Leaflet
-
-## 🚀 Run Locally
 ```bash
 npm install
-npm start
+npm run dev
 ```
-Open `http://localhost:3000`
 
-## 🙏 Credits
-Photos: Wikipedia / Wikimedia Commons  
-Maps: OpenStreetMap contributors
+Open the local address Vite prints (usually http://localhost:5173).
 
-## 👥 Founders
-Dinesh and Janarthan Vignesh<img width="1280" height="720" alt="07-contact" src="https://github.com/user-attachments/assets/489e0675-1c7e-483c-89e8-ff583cc9c43e" />
-<img width="1280" height="720" alt="02-booking" src="https://github.com/user-attachments/assets/173fa082-c187-4eb6-8c01-7c8dfa8ecc58" />
-<img width="1280" height="720" alt="01-home" src="https://github.com/user-attachments/assets/f2362abf-a3fc-46c2-8154-da942a5625d0" />
+## 2. Important customisation before publishing
+1. Open `src/main.jsx` and replace `917538818137` in `whatsappNumber` with your WhatsApp business number, digits only including country code.
+2. Replace the sample review text with real customer reviews and get permission to publish them.
+3. Replace sample partner placeholders with partner names and public business contact details only after permission.
+4. Confirm actual food menus, prices, accommodation and travel availability. Current prices are illustrative only.
+5. Add the founder's verified experience details; do not publish the sample note unchanged.
+6. Review destination photos, image licensing and all business claims before launch.
+
+## 3. Build for hosting
+```bash
+npm run build
+```
+Upload the generated `dist` folder to a static hosting provider (for example Netlify, Vercel or Cloudflare Pages). No backend/database is included yet. Enquiry details are passed to WhatsApp; they are not saved in a database.
+
+## 4. Image notes
+The demo uses remotely hosted Unsplash image URLs. Internet is required to load them. Replace them with your own licensed photos for production. The logo is `public/logo.svg` and can be edited as an SVG file.
